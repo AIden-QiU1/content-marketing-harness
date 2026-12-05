@@ -1,0 +1,25 @@
+# 凭据与敏感文件：一律不进版本库
+.env
+.env.*
+*.secret
+*.secrets
+secrets.json
+credentials.json
+lark-mcp.config.json
+*.dpapi
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# 本地备份与临时产物
+*.bak
+*.bak-*
+*.tmp
+*.log
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
