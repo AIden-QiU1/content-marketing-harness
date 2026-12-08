@@ -13,9 +13,10 @@ WorkBuddy 侧「内容营销」域的**简单 Harness**：把「对接哪个账�
 
 | 项 | 状态 |
 |---|---|
-| 内容营销飞书账号接入 | **未完成**：profile 未创建、未授权 |
+| 内容营销飞书账号接入 | **已完成**（2026-12-05）：profile `content-marketing`，8 个读 scope 实测通过 |
 | Harness 目录 | 骨架已建，事实已记录 |
-| 远程仓库 | 待创建 / 待推送 |
+| 远程仓库 | `github.com/AIden-QiU1/content-marketing-harness`（已推送 2 个提交） |
+| Claude 接手 | 2026-12-08 起由 Claude 执行自媒体 AI 侧开发；入口 `CLAUDE.md` |
 
 ## 怎么用
 

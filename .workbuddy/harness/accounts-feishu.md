@@ -13,7 +13,7 @@
 | 应用名 | 「邱生峰的飞书 CLI」 | 「qiu」（截图核实） |
 | 授权方式 | 已授权，token 有效 | Device Flow，**已于 2026-12-05 20:30 授权完成** |
 | 授权用户 | 邱生峰 | 邱生峰 `ou_e7cc299c15b0489a9b26a66d84987a60` |
-| 已授权域 | 全域 | `im,docs,drive,wiki,base,sheets`（**缺 slides**） |
+| 已授权域 | 全域 | `im,docs,drive,wiki,base,sheets,slides`（slides 于 2026-12-05 20:38 补齐） |
 | 调用时 | 默认（不加参数） | 必须加 `--profile content-marketing` |
 | 配置文件 | `~/.lark-cli/config.json` | 同一个文件内的另一个 profile 条目 |
 
@@ -22,7 +22,7 @@
 - `lark-cli --profile content-marketing whoami` → `identity: user`、`tokenStatus: ready`、onBehalfOf 邱生峰。bot 身份也 ready。
 - 主账号未受影响：`profile list` 里主账号仍 `active: true`、`tokenStatus: valid`。
 - **已授权 scope 实测清单**（节选）：`im:message:readonly`、`im:message.group_msg:get_as_user`、`im:chat:read`、`im:chat.members:read`、`docx:document:readonly`、`docs:document.content:read`、`drive:drive.metadata:readonly`、`drive:file:download`、`wiki:node:read`、`wiki:space:read`、`base:app:read`、`base:record:read`、`base:table:read`、`sheets:spreadsheet:read`、`search:docs:read`、`search:message`。
-- **缺口**：`slides:presentation:read` 未授权 → 幻灯片类内容读不了。补授权需重跑 Device Flow 并加 `--domain slides`。
+- ~~缺口：`slides:presentation:read` 未授权~~ → **已于 2026-12-05 20:38 补齐**，8 个读 scope 逐项 `auth check` 通过（见工作区 `INDEX.md` §四）。补授权时要把原有域一起带上，否则新 token 会覆盖旧权限。
 - **实测能力**（群 `oc_a1a352c92f0b1cc94fa720def7f9edcb`「蔡永茂, 邱生峰, 用户678713」）：
   - `im +chat-search --query <群名/成员名>` → 拿到 chat_id；
   - `im +chat-messages-list --chat-id <oc_> --order asc --page-all` → 29 条消息，`has_more=false`；
