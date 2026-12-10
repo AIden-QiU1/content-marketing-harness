@@ -5,7 +5,7 @@
 | 事实 | 核验日期 | 有效期 | 复核方法 | 状态 |
 |---|---|---|---|---|
 | 内容营销飞书 profile `content-marketing`（App `cli_ab99705648b85cce`），user 身份，8 个读 scope（im / docx / sheets / base / wiki / drive / search / slides）可用 | 2026-12-05 | 7 天 | `lark-cli --profile content-marketing auth status` 与 `auth check --scope "<空格分隔>"` | 2026-12-12 前有效 |
-| **Claude 侧已直连内容营销飞书**：沙箱 lark-cli（`C:\Users\qiushengfeng\.claude-cowork-keys\lark.sh --profile content-marketing`，凭据加密存同目录 `lark-home`），user 身份 邱生峰 `ou_e7cc…`。申请的是 17 个只读 scope，但飞书把该用户对该应用**历史授予的写权限一并合入**（docx 创建、im 撤回、base 增删等）——工具上能写，纪律上仍只读，写入按 C 级逐次确认。实测读群 `oc_a1a352…` 成功，最新消息仍是 2026-11-13 | 2026-12-10 | 7 天 | `lark.sh --profile content-marketing auth status` | 有效 |
+| **Claude 侧已直连内容营销飞书**：沙箱 lark-cli（`C:\Users\qiushengfeng\.claude-cowork-keys\lark.sh --profile content-marketing`，凭据加密存同目录 `lark-home`），user 身份 邱生峰 `ou_e7cc…`。2026-12-10 按用户要求以 `--recommend` 申请完整权限，现 223 个 scope（含读写），refresh token 到 2026-12-17 23:04；工具上能写，纪律上写入（发消息、改文档、改权限）仍按 C 级逐次确认。实测读群 `oc_a1a352…` 成功，最新消息仍是 2026-11-13 | 2026-12-10 | 7 天 | `lark.sh --profile content-marketing auth status` | 有效 |
 | 主账号 profile `cli_aa63df77bc399cfb` 的 refresh token 到期时间 `2026-12-12T18:34:36+08:00` | 2026-12-05 | 到期日 | `lark-cli whoami` 看 `refreshExpiresAt` | **4 天内到期，到期前需用户重新授权**（Claude 不代做） |
 | 开发仓 `content-marketing-agent` 与本仓的 remote 均为 `github.com/AIden-QiU1/*`，`main` 已推送到 `cee1d0e`（agent）、`042ff6b`（harness） | 2026-12-08 | 每次推送前 | `git log origin/main -1` | 有效 |
 | 两个仓库 `main` 已含 I1、I2（agent `968eeba`，harness 见 git log）；推送用 Claude 专用密钥 `C:\Users\qiushengfeng\.claude-cowork-keys\github_ed25519`（用户 2026-12-08 已加到 GitHub） | 2026-12-08 | 推送前 | `git log origin/main -1` | 有效 |
